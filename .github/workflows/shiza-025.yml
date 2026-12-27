@@ -1,0 +1,23 @@
+name: Publish Shiza 0.2.5 pre-release
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/shiza-025.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'TheDarkenSpeed/Shiza-SPT' && github.event.head_commit.message == 'Prepare Shiza 0.2.5 public pre-release'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify and publish the packaged build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          file=Shiza-0.2.5-SPT5.zip
+          gh api "repos/$GH_REPO/contents/dist/$file?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > "$file"
+          echo "57360c612e79c76027747c614d243ad39c48c9dd02820398ac24b8df3f6a74c6  $file" | sha256sum -c -
+          gh api "repos/$GH_REPO/contents/RELEASE.md?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > notes.md
+          gh release create v0.2.5 "$file" --target "$GITHUB_SHA" --prerelease --title 'Shiza v0.2.5 — First Public Pre-release' --notes-file notes.md

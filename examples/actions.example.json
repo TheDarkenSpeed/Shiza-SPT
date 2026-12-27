@@ -1,0 +1,15 @@
+{
+ "Grenade":["OnGrenade","Negative"],
+ "Pickup":["GoodWork","Roger"],
+ "Jacket":["Look","Negative"],
+ "Container":["CoverMe","Roger"],
+ "Corpse":["NeedHelp","Negative","GoodWork"],
+ "Door":["OpenDoor","Negative"],
+ "CheckAmmo":["NeedAmmo","Negative"],
+ "Reload":["GoodWork","Roger"],
+ "Kill":["OnLostVisual","GoodWork"],
+ "Damage":["GoodWork","BadWork"],
+ "Heal":["NeedMedkit","Roger"],
+ "Prone":["Gogogo","Stop"],
+ "Quiet":["Silence","Gogogo"]
+}
