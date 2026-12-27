@@ -1,10 +1,10 @@
 # Shiza
+Your PMC speaks automatically in their selected BEAR or USEC voice. Check a magazine, reload or search a body and your character may speak up. The optional Шиза trait grants +5 points. There is no idle chatter.
+
 
 [Download Shiza 0.2.5 for SPT 5.0](https://github.com/TheDarkenSpeed/Shiza-SPT/raw/main/dist/Shiza-0.2.5-SPT5.zip) · [Release notes](RELEASE.md)
 
 **SPT 5.0 · Seasonal Character 1.3.x · Public pre-release 0.2.5**
-
-Your PMC speaks automatically in their selected BEAR or USEC voice. Check a magazine, reload or search a body and your character may speak up. The optional **Шиза** trait grants **+5 points**. There is no idle chatter.
 
 ## Install
 
